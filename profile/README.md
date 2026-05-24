@@ -2,7 +2,6 @@
     <img src="https://raw.githubusercontent.com/tricosia/.github/main/profile/logo.png" width="128" height="128">
     <h1>Tricosia Netzwerk</h1>
     <p>Dein Minecraft-Prison-Server.</p>
-
     <img src="https://img.shields.io/badge/Java-21-orange?style=flat-square&logo=openjdk" alt="Java">
     <img src="https://img.shields.io/badge/Paper-1.21-blue?style=flat-square" alt="Paper">
     <img src="https://img.shields.io/badge/Laravel-11-red?style=flat-square&logo=laravel" alt="Laravel">
